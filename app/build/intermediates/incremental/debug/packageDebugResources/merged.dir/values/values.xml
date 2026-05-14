@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="background">#F5F7FB</color>
+    <color name="chart_primary">#2563EB</color>
+    <color name="chart_secondary">#F97316</color>
+    <color name="expense_red">#B91C1C</color>
+    <color name="income_green">#15803D</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_surface">#1F2937</color>
+    <color name="primary">#0F766E</color>
+    <color name="primary_dark">#115E59</color>
+    <color name="secondary">#EA580C</color>
+    <color name="surface">#FFFFFF</color>
+    <string name="add_transaction">Add item</string>
+    <string name="all_categories">All categories</string>
+    <string name="all_types">All types</string>
+    <string name="amount_hint">Amount</string>
+    <string name="app_name">Expense Tracker</string>
+    <string name="apply_filters">Apply filters</string>
+    <string name="category_hint">Category</string>
+    <string name="chart_title">Monthly spend</string>
+    <string name="date_hint">Date (YYYY-MM-DD)</string>
+    <string name="delete_transaction">Delete transaction</string>
+    <string name="end_date_hint">End date</string>
+    <string name="entry_title_hint">Title</string>
+    <string name="expense">Expense</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="filters_title">Filters</string>
+    <string name="history_title">History</string>
+    <string name="income">Income</string>
+    <string name="no_transactions">No transactions yet. Add income or expense items to get started.</string>
+    <string name="note_hint">Note (optional)</string>
+    <string name="reset_filters">Reset</string>
+    <string name="start_date_hint">Start date</string>
+    <string name="summary_balance">Balance</string>
+    <string name="summary_expense">Expense</string>
+    <string name="summary_income">Income</string>
+    <string name="summary_title">Overview</string>
+    <string name="total_label">Total</string>
+    <style name="Theme.ExpenseTrackerApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/primary_dark</item>
+    </style>
+</resources>

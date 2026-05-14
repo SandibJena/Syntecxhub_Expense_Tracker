@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="summary_title">Overview</string>
+    <string name="summary_income">Income</string>
+    <string name="summary_expense">Expense</string>
+    <string name="summary_balance">Balance</string>
+    <string name="filters_title">Filters</string>
+    <string name="all_categories">All categories</string>
+    <string name="all_types">All types</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="apply_filters">Apply filters</string>
+    <string name="reset_filters">Reset</string>
+    <string name="chart_title">Monthly spend</string>
+    <string name="entry_title_hint">Title</string>
+    <string name="amount_hint">Amount</string>
+    <string name="category_hint">Category</string>
+    <string name="note_hint">Note (optional)</string>
+    <string name="date_hint">Date (YYYY-MM-DD)</string>
+    <string name="add_transaction">Add item</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="history_title">History</string>
+    <string name="no_transactions">No transactions yet. Add income or expense items to get started.</string>
+    <string name="total_label">Total</string>
+    <string name="delete_transaction">Delete transaction</string>
+    <string name="start_date_hint">Start date</string>
+    <string name="end_date_hint">End date</string>
+</resources>

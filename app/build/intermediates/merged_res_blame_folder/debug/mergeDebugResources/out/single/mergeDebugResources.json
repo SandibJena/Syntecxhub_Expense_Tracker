@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.expensetracker.app-debug-43:/layout_item_transaction.xml.flat",
+        "source": "com.example.expensetracker.app-main-45:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.example.expensetracker.app-debug-43:/layout_activity_main.xml.flat",
+        "source": "com.example.expensetracker.app-main-45:/layout/activity_main.xml"
+    }
+]
